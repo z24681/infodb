@@ -1,0 +1,16 @@
+{
+  "compatibility_date": "2025-10-08",
+  "main": "src/index.ts",
+  "name": "infodb",
+  "upload_source_maps": true,
+  "observability": {
+    "enabled": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "infoDB",
+      "database_id": "9e9c4cee-5cd0-417b-b00f-d279940ec666"
+    }
+  ]
+}
